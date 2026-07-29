@@ -1,0 +1,26 @@
+# Secrets
+.env
+settings.json
+
+# Logs
+*.log
+bot.log
+
+# State / data
+paper_state.json
+state_backups/
+backtest_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+{
+  "name": "EMA9_50_Crossover_VPS",
+  "description": "EMA(9,50) crossover 4h, TOP-5, 2x leverage, compound 30%, EMA200 filter",
+  "version": "3.0.0",
+  "coins": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "AAVEUSDT", "LINKUSDT"],
+  "timeframe": "240",
+  "strategy": {
+    "type": "ema_crossover",
+    "fast_ema": 9,
+    "slow_ema": 50,
+    "trend_filter_ema": 200,
+    "tp_pct": 8.0,
+    "sl_pct": 5.0,
+    "close_on_reverse": false,
+    "timeout_hours": 168
+  },
+  "risk_management": {
+    "mode": "fixed",
+    "leverage": 2,
+    "max_positions": 2,
+    "risk_per_trade": 0.30,
+    "compounding": true,
+    "initial_deposit": 1000.0,
+    "min_balance": 50.0,
+    "fee": 0.001
+  },
+  "vps": {
+    "run_interval_hours": 4,
+    "log_file": "bot.log",
+    "backup_states": true,
+    "max_backup_days": 30
+  }
+}
